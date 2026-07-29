@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push(i)})
+(window,'GTM-KL4FQVG','google_tags_first_party');</script><script>(function(w,d,s,l){w[l]=w[l]||[];(function(){w[l].push(arguments);})('set', 'developer_id.dY2E1Nz', true);
+		var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s);j.async=true;j.src='/cake/';
+		f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer');</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Segredo que Mudará Sua Vida Financeira</title>
+  <style>
+    /* ── Reset & Base ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #f9fafb;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ── Tokens ── */
+    :root {
+      --green:   #16a34a;
+      --green-d: #15803d;
+      --blue:    #1e3a5f;
+      --gold:    #f59e0b;
+      --light:   #f0fdf4;
+      --gray:    #6b7280;
+      --border:  #e5e7eb;
+    }
+
+    /* ── Utility ── */
+    .container { max-width: 780px; margin: 0 auto; padding: 0 20px; }
+    .tag {
+      display: inline-block;
+      background: var(--light);
+      color: var(--green);
+      border: 1px solid #bbf7d0;
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    /* ── CTA Button ── */
+    .btn {
+      display: inline-block;
+      background: var(--green);
+      color: #fff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      padding: 18px 44px;
+      border-radius: 10px;
+      cursor: pointer;
+      border: none;
+      transition: background .2s, transform .15s;
+      letter-spacing: .02em;
+      text-align: center;
+    }
+    .btn:hover { background: var(--green-d); transform: translateY(-2px); }
+    .btn-wrap { text-align: center; margin: 12px 0 8px; }
+    .btn-sub {
+      text-align: center;
+      font-size: .78rem;
+      color: var(--gray);
+      margin-top: 8px;
+    }
+
+    /* ════════════════════════════════
+       HERO
+    ════════════════════════════════ */
+    .hero {
+      background: linear-gradient(160deg, #0f2744 0%, #1e3a5f 60%, #164e30 100%);
+      color: #fff;
+      padding: 80px 20px 72px;
+      text-align: center;
+    }
+    .hero .tag { background: rgba(255,255,255,.12); color: #86efac; border-color: rgba(255,255,255,.2); }
+    .hero h1 {
+      font-size: clamp(1.9rem, 5vw, 2.9rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      max-width: 680px;
+      margin-inline: auto;
+    }
+    .hero h1 span { color: #4ade80; }
+    .hero p.sub {
+      font-size: clamp(1rem, 2.5vw, 1.2rem);
+      color: #cbd5e1;
+      max-width: 580px;
+      margin: 0 auto 32px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 36px;
+    }
+    .badge {
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(255,255,255,.2);
+      color: #e2e8f0;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: .82rem;
+      font-weight: 500;
+    }
+
+    /* ════════════════════════════════
+       PAIN
+    ════════════════════════════════ */
+    .pain { background: #fff; padding: 72px 20px; }
+    .pain h2 {
+      font-size: clamp(1.4rem, 3.5vw, 2rem);
+      font-weight: 800;
+      text-align: center;
+      margin-bottom: 32px;
+      color: var(--blue);
+    }
+    .pain-list {
+      list-style: none;
+      max-width: 560px;
+      margin: 0 auto 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pain-list li {
+      background: #fef9f0;
+      border-left: 4px solid var(--gold);
+      padding: 14px 18px;
+      border-radius: 0 8px 8px 0;
+      font-style: italic;
+      color: #374151;
+      font-size: .97rem;
+    }
+    .pain p.resolution {
+      max-width: 560px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 1.05rem;
+      color: #374151;
+    }
+    .pain p.resolution strong { color: var(--green); }
+
+    /* ════════════════════════════════
+       BENEFITS
+    ════════════════════════════════ */
+    .benefits { background: var(--light); padding: 72px 20px; }
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.4rem, 3.5vw, 2rem);
+      font-weight: 800;
+      color: var(--blue);
+      margin-bottom: 40px;
+    }
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .benefit-card {
+      background: #fff;
+      border: 1px solid #d1fae5;
+      border-radius: 12px;
+      padding: 24px 20px;
+    }
+    .benefit-card .icon { font-size: 1.8rem; margin-bottom: 12px; }
+    .benefit-card h3 { font-size: .97rem; font-weight: 700; color: var(--blue); margin-bottom: 6px; }
+    .benefit-card p { font-size: .88rem; color: var(--gray); }
+
+    /* ════════════════════════════════
+       MODULES
+    ════════════════════════════════ */
+    .modules { background: #fff; padding: 72px 20px; }
+    .module-table {
+      width: 100%;
+      max-width: 700px;
+      margin: 0 auto;
+      border-collapse: collapse;
+      font-size: .93rem;
+    }
+    .module-table th {
+      background: var(--blue);
+      color: #fff;
+      padding: 12px 16px;
+      text-align: left;
+      font-weight: 700;
+    }
+    .module-table td { padding: 13px 16px; border-bottom: 1px solid var(--border); color: #374151; }
+    .module-table tr:last-child td { border-bottom: none; }
+    .module-table tr:nth-child(even) td { background: #f8fafc; }
+    .module-num {
+      background: var(--green);
+      color: #fff;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: .8rem;
+    }
+
+    /* ════════════════════════════════
+       FOR WHOM
+    ════════════════════════════════ */
+    .forwhom { background: var(--light); padding: 72px 20px; }
+    .forwhom-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    @media (max-width: 560px) { .forwhom-cols { grid-template-columns: 1fr; } }
+    .fw-box { background: #fff; border-radius: 12px; padding: 24px 20px; }
+    .fw-box h3 { font-size: 1rem; font-weight: 700; margin-bottom: 14px; }
+    .fw-box.yes h3 { color: var(--green); }
+    .fw-box.no  h3 { color: #ef4444; }
+    .fw-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .fw-list li { font-size: .9rem; color: #374151; display: flex; gap: 8px; align-items: flex-start; }
+    .fw-list li span { flex-shrink: 0; font-size: 1rem; }
+
+    /* ════════════════════════════════
+       TESTIMONIALS
+    ════════════════════════════════ */
+    .testimonials { background: #fff; padding: 72px 20px; }
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .testi-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 20px;
+      position: relative;
+    }
+    .testi-card::before {
+      content: '\201C';
+      font-size: 4rem;
+      color: #d1fae5;
+      position: absolute;
+      top: 8px; left: 16px;
+      line-height: 1;
+      font-family: Georgia, serif;
+    }
+    .testi-card p { font-size: .9rem; color: #374151; margin-bottom: 16px; position: relative; z-index: 1; }
+    .testi-author { font-size: .82rem; font-weight: 700; color: var(--blue); }
+    .testi-role { font-size: .78rem; color: var(--gray); }
+    .stars { color: var(--gold); font-size: .9rem; margin-bottom: 8px; }
+
+    /* ════════════════════════════════
+       OFFER
+    ════════════════════════════════ */
+    .offer {
+      background: linear-gradient(135deg, #0f2744 0%, #164e30 100%);
+      color: #fff;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .offer h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; margin-bottom: 12px; }
+    .offer p.sub { color: #94a3b8; font-size: 1rem; margin-bottom: 36px; max-width: 500px; margin-inline: auto; margin-bottom: 36px; }
+    .price-block { margin-bottom: 36px; }
+    .price-old {
+      font-size: 1.1rem;
+      color: #94a3b8;
+      text-decoration: line-through;
+      margin-bottom: 4px;
+    }
+    .price-main { font-size: clamp(2.8rem, 8vw, 4rem); font-weight: 900; color: #4ade80; line-height: 1; }
+    .price-note { font-size: .85rem; color: #86efac; margin-top: 6px; }
+    .guarantee-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+    .guarantee-item {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.15);
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-size: .82rem;
+      color: #e2e8f0;
+    }
+    .offer .btn { font-size: 1.2rem; padding: 20px 56px; }
+    .offer .btn-sub { color: #64748b; }
+
+    /* ════════════════════════════════
+       FAQ
+    ════════════════════════════════ */
+    .faq { background: #fff; padding: 72px 20px; }
+    .faq-list { max-width: 660px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      background: #f8fafc;
+      border: none;
+      text-align: left;
+      padding: 16px 20px;
+      font-size: .97rem;
+      font-weight: 700;
+      color: var(--blue);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .faq-q .arrow { font-size: 1rem; transition: transform .25s; flex-shrink: 0; }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .3s ease, padding .3s;
+      font-size: .92rem;
+      color: #374151;
+      padding: 0 20px;
+    }
+    .faq-item.open .faq-a { max-height: 200px; padding: 14px 20px; }
+    .faq-item.open .arrow { transform: rotate(180deg); }
+
+    /* ════════════════════════════════
+       CONTACT
+    ════════════════════════════════ */
+    .contact { background: var(--light); padding: 72px 20px; text-align: center; }
+    .contact h2 { font-size: clamp(1.4rem, 3.5vw, 1.9rem); font-weight: 800; color: var(--blue); margin-bottom: 12px; }
+    .contact p { color: var(--gray); margin-bottom: 32px; }
+    .contact-items {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .contact-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 28px;
+      flex: 1;
+      min-width: 180px;
+    }
+    .contact-card .icon { font-size: 1.6rem; margin-bottom: 8px; }
+    .contact-card p { font-size: .88rem; color: var(--gray); margin: 0; }
+    .contact-card a { font-weight: 600; color: var(--blue); }
+
+    /* ════════════════════════════════
+       FOOTER
+    ════════════════════════════════ */
+    footer {
+      background: #0f172a;
+      color: #64748b;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: .8rem;
+    }
+
+    /* ── Responsive tweaks ── */
+    @media (max-width: 480px) {
+      .hero { padding: 60px 20px 56px; }
+      .btn { padding: 16px 32px; font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ════ HERO ════ -->
+<section class="hero">
+  <div class="container">
+    <span class="tag">📘 E-book de Educação Financeira</span>
+    <h1>Você Trabalha Muito, Mas o Dinheiro <span>Nunca Sobra?</span></h1>
+    <p class="sub">Descubra o método simples que está ajudando pessoas comuns a sair das dívidas, guardar dinheiro de verdade e construir uma vida financeira estável - sem precisar ganhar mais para isso.</p>
+    <div class="badges">
+      <span class="badge">✅ Acesso imediato</span>
+      <span class="badge">📄 Formato PDF</span>
+      <span class="badge">📱 Leia em qualquer dispositivo</span>
+      <span class="badge">🔒 Compra 100% segura</span>
+    </div>
+    <div class="btn-wrap">
+      <a class="btn" href="#oferta">Comprar agora →</a>
+    </div>
+    <p class="btn-sub" style="color:#64748b;">Oferta de lançamento: de R$47 por apenas R$27</p>
+  </div>
+</section>
+
+<!-- ════ PAIN ════ -->
+<section class="pain">
+  <div class="container">
+    <h2>Você já se pegou pensando assim?</h2>
+    <ul class="pain-list">
+      <li>"Ganho bem, mas no fim do mês não sobra nada."</li>
+      <li>"Tenho dívidas que parecem não ter fim."</li>
+      <li>"Quero investir, mas não sei por onde começar."</li>
+      <li>"Parece que dinheiro foi feito para os outros, não pra mim."</li>
+    </ul>
+    <p class="resolution">Se você se identificou com pelo menos uma dessas frases, este e-book foi escrito para você.<br><br>
+    A verdade é que ninguém nos ensina a lidar com dinheiro - nem a escola, nem os pais. O resultado é uma geração inteira presa no ciclo de trabalhar para pagar contas.<br><br>
+    <strong>Mas existe uma saída. E ela começa com uma única decisão.</strong></p>
+  </div>
+</section>
+
+<!-- ════ BENEFITS ════ -->
+<section class="benefits">
+  <div class="container">
+    <h2 class="section-title">O que você vai ganhar com este e-book</h2>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="icon">💡</div>
+        <h3>Entenda por que o dinheiro some</h3>
+        <p>Descubra os padrões invisíveis que drenam sua renda todo mês.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">📊</div>
+        <h3>Orçamento que realmente funciona</h3>
+        <p>Sem planilhas complicadas ou sacrifícios absurdos.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🏦</div>
+        <h3>Crie sua reserva de emergência</h3>
+        <p>Mesmo que hoje você ache impossível economizar.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">📈</div>
+        <h3>Primeiros passos em investimentos</h3>
+        <p>De forma segura, simples e acessível para qualquer renda.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🧠</div>
+        <h3>Reprograme sua mentalidade</h3>
+        <p>O problema raramente é a renda - é o comportamento.</p>
+      </div>
+      <div class="benefit-card">
+        <div class="icon">🎯</div>
+        <h3>Metas financeiras reais</h3>
+        <p>Com um plano concreto para alcançá-las mês a mês.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ MODULES ════ -->
+<section class="modules">
+  <div class="container">
+    <h2 class="section-title">O que você vai aprender: 6 módulos práticos</h2>
+    <table class="module-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Módulo</th>
+          <th>O que você aprende</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><span class="module-num">01</span></td>
+          <td><strong>A Raiz do Problema</strong></td>
+          <td>Por que a maioria nunca sai do aperto financeiro</td>
+        </tr>
+        <tr>
+          <td><span class="module-num">02</span></td>
+          <td><strong>O Mapa do Seu Dinheiro</strong></td>
+          <td>Como mapear entradas, saídas e achar onde o dinheiro some</td>
+        </tr>
+        <tr>
+          <td><span class="module-num">03</span></td>
+          <td><strong>O Método das 3 Caixas</strong></td>
+          <td>Sistema simples para organizar qualquer renda</td>
+        </tr>
+        <tr>
+          <td><span class="module-num">04</span></td>
+          <td><strong>A Reserva que Muda Tudo</strong></td>
+          <td>Como construir sua segurança financeira passo a passo</td>
+        </tr>
+        <tr>
+          <td><span class="module-num">05</span></td>
+          <td><strong>Seu Primeiro Investimento</strong></td>
+          <td>Como investir com pouco, sem riscos desnecessários</td>
+        </tr>
+        <tr>
+          <td><span class="module-num">06</span></td>
+          <td><strong>A Mentalidade do Crescimento</strong></td>
+          <td>Hábitos e crenças de quem constrói riqueza de verdade</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ════ FOR WHOM ════ -->
+<section class="forwhom">
+  <div class="container">
+    <h2 class="section-title">Este e-book é para você?</h2>
+    <div class="forwhom-cols">
+      <div class="fw-box yes">
+        <h3>✅ É para você se...</h3>
+        <ul class="fw-list">
+          <li><span>✔️</span> Está endividado e quer sair dessa situação</li>
+          <li><span>✔️</span> Tem renda mas não consegue guardar nada</li>
+          <li><span>✔️</span> Quer começar a investir mas não sabe como</li>
+          <li><span>✔️</span> Busca mais segurança financeira</li>
+          <li><span>✔️</span> Quer construir um futuro melhor para sua família</li>
+        </ul>
+      </div>
+      <div class="fw-box no">
+        <h3>❌ Não é para você se...</h3>
+        <ul class="fw-list">
+          <li><span>🚫</span> Você quer fórmulas mágicas para ficar rico rápido</li>
+          <li><span>🚫</span> Não está disposto a mudar nenhum hábito</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ TESTIMONIALS ════ -->
+<section class="testimonials">
+  <div class="container">
+    <h2 class="section-title">Quem já transformou sua vida financeira</h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Em 30 dias aplicando o Método das 3 Caixas, consegui guardar R$400 pela primeira vez em anos. Parece pouco, mas pra mim foi uma revolução."</p>
+        <div class="testi-author">Mariana S., 34 anos</div>
+        <div class="testi-role">Professora - São Paulo/SP</div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"Simples, direto e sem enrolação. Hoje tenho minha reserva de emergência e já estou investindo em renda fixa. Recomendo muito."</p>
+        <div class="testi-author">Carlos T., 41 anos</div>
+        <div class="testi-role">Autônomo - Belo Horizonte/MG</div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p>"A parte sobre mentalidade financeira foi o que mais me impactou. Hoje enxergo o dinheiro de forma completamente diferente."</p>
+        <div class="testi-author">Fernanda L., 28 anos</div>
+        <div class="testi-role">Analista - Curitiba/PR</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ OFFER ════ -->
+<section class="offer" id="oferta">
+  <div class="container">
+    <span class="tag" style="background:rgba(255,255,255,.1);color:#86efac;border-color:rgba(255,255,255,.2);">🚀 Oferta de Lançamento</span>
+    <h2>Chegou a hora de mudar sua relação com o dinheiro.</h2>
+    <p class="sub">Acesso imediato ao guia prático que vai do diagnóstico ao seu primeiro investimento.</p>
+    <div class="price-block">
+      <div class="price-old">De R$ 47,00</div>
+      <div class="price-main">R$ 27</div>
+      <div class="price-note">Preço especial de lançamento - por tempo limitado</div>
+    </div>
+    <div class="guarantee-list">
+      <span class="guarantee-item">✅ Acesso imediato após pagamento</span>
+      <span class="guarantee-item">📄 Formato PDF universal</span>
+      <span class="guarantee-item">🔄 Garantia de 7 dias ou seu dinheiro de volta</span>
+    </div>
+    <div class="btn-wrap">
+      <a class="btn" href="#">Comprar agora →</a>
+    </div>
+    <p class="btn-sub">🔒 Compra 100% segura e protegida</p>
+  </div>
+</section>
+
+<!-- ════ FAQ ════ -->
+<section class="faq">
+  <div class="container">
+    <h2 class="section-title">Perguntas Frequentes</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q">Como recebo o e-book após a compra? <span class="arrow">▼</span></button>
+        <div class="faq-a">Imediatamente após a confirmação do pagamento, você recebe um e-mail com o link para download do PDF. É instantâneo.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Em que dispositivos posso ler? <span class="arrow">▼</span></button>
+        <div class="faq-a">Em qualquer um - celular, tablet, computador ou e-reader. O formato PDF é universal e não requer nenhum aplicativo especial.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Preciso ter conhecimento prévio em finanças? <span class="arrow">▼</span></button>
+        <div class="faq-a">Não. O e-book foi escrito para quem está começando do zero. A linguagem é simples, direta e sem jargões complicados.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">E se eu não gostar? <span class="arrow">▼</span></button>
+        <div class="faq-a">Sem problema. Você tem 7 dias de garantia total. Se não ficar satisfeito, basta entrar em contato e devolveremos 100% do seu dinheiro - sem perguntas.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">O conteúdo é atualizado? <span class="arrow">▼</span></button>
+        <div class="faq-a">Sim. Os princípios ensinados são atemporais e aplicáveis à realidade financeira brasileira atual.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ CONTACT ════ -->
+<section class="contact">
+  <div class="container">
+    <h2>Ficou com alguma dúvida?</h2>
+    <p>Estamos aqui para te ajudar antes e depois da sua compra.</p>
+    <div class="contact-items">
+      <div class="contact-card">
+        <div class="icon">📧</div>
+        <p><a href="mailto:contato@seudominio.com.br">contato@seudominio.com.br</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">📱</div>
+        <p><a href="https://wa.me/55XX000000000">WhatsApp: (XX) XXXXX-XXXX</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="icon">🕐</div>
+        <p>Seg–Sex, das 9h às 18h</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ FOOTER ════ -->
+<footer>
+  <p>© 2026 <strong>[Seu Nome / Marca]</strong>. Todos os direitos reservados.</p>
+  <p style="margin-top:6px;">Este e-book tem fins exclusivamente educativos.</p>
+</footer>
+
+<script>
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
